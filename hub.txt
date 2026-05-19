@@ -1,0 +1,5 @@
+hub Variants Screening
+shortLabel Variants Screening
+longLabel Variants Screening
+genomesFile genomes.txt 
+email  molecular.biology.lab.hesso@gmail.com
